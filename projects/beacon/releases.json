@@ -35,6 +35,23 @@
                         }
                     }
                 }
+            },
+            "2": {
+                "0": {
+                    "0": {
+                        "time": "02 Dec 26 15:18 +0530",
+                        "description": "Arbitrum One eth bridge, hardened message checks; needs libcurl4",
+                        "bundles": {
+                            "linux-amd64.supervisor": {
+                                "runner": "linux-amd64.supervisor.runner01",
+                                "data": {
+                                    "beacon": "http://public.artifacts.marlin.pro/projects/beacon/1.2.0/beacon-linux_amd64",
+                                    "beacon_checksum": "cd698de6f638bca7e3b0246ac698bc76"
+                                }
+                            }
+                        }
+                    }
+                }
             }
         }
     }
